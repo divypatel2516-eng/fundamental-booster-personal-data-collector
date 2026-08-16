@@ -2,7 +2,7 @@
 Enter "help" below or click "Help" above for more information.'''
 # Fundamental Booster
 # Interactive Personal Data Collector
-# Author: Your Name
+# Author: divy patel
 
 print("=" * 55)
 print("       WELCOME TO THE PERSONAL DATA COLLECTOR")
